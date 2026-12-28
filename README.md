@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # flutter_practice
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# flutter-practice
+A Flutter task list app built while learning Flutter.
+>>>>>>> ecc6a89789f754db8361a2901111ea2def61f8dd
